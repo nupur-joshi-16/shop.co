@@ -1,0 +1,394 @@
+/* ========== Fonts ========== */
+
+@font-face {
+  font-family: "Satoshi";
+  src:
+    url("./font/Satoshi-Regular.woff2") format("woff2"),
+    url("./font/Satoshi-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Integral CF";
+  src:
+    url("./font/integralcf-bold.woff2") format("woff2"),
+    url("./font/integralcf-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ========== Base ========== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Satoshi", sans-serif;
+  font-size: 1.6rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 124rem;
+  margin: 0 auto;
+  padding: 0 1.6rem;
+}
+
+/* ========== Announcement Bar ========== */
+
+.announcement-bar {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.2rem;
+}
+
+.announcement-bar a {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* ========== Header ========== */
+
+.header {
+  padding: 1.8rem 0;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-button,
+.header-actions button {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  font-family: "Integral CF", sans-serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+/* ========== Hero ========== */
+
+.hero {
+  background-color: #f2f0f1;
+}
+
+.hero-content {
+  padding: 4rem 1.6rem;
+}
+
+.hero h1 {
+  font-family: "Integral CF", sans-serif;
+  font-size: 3.6rem;
+  line-height: 1;
+  margin-bottom: 2rem;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 2.4rem;
+}
+
+.hero button {
+  width: 100%;
+  border: none;
+  border-radius: 6.2rem;
+  padding: 1.6rem;
+  background-color: #000;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin-bottom: 2.4rem;
+}
+
+.hero-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.4rem;
+}
+
+.hero-numbers > div {
+  text-align: center;
+}
+
+.hero-numbers h3 {
+  font-size: 3.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.hero-numbers p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+}
+
+/* ========== New Arrivals ========== */
+
+.new-arrivals {
+  padding: 5rem 1.6rem;
+}
+
+.new-arrivals h2 {
+  font-family: "Integral CF", sans-serif;
+  font-size: 3.2rem;
+  text-align: center;
+  margin-bottom: 3.2rem;
+}
+
+.products {
+  display: flex;
+  gap: 1.6rem;
+  overflow-x: auto;
+}
+
+.product-card {
+  min-width: 20rem;
+}
+
+.product-image {
+  background-color: #f2f0f1;
+  border-radius: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+.product-image img {
+  width: 100%;
+  display: block;
+}
+
+.product-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.product-rating {
+  margin-bottom: 0.8rem;
+}
+
+.product-price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 3.6rem;
+}
+
+.new-arrivals > a {
+  display: block;
+  width: 100%;
+  padding: 1.4rem;
+  border: 1px solid #ddd;
+  border-radius: 6.2rem;
+  text-align: center;
+}
+
+.top-selling h2 {
+  font-family: "Integral CF", sans-serif;
+  font-size: 3.2rem;
+  text-align: center;
+  margin-bottom: 3.2rem;
+}
+
+/* ========== Browse by Dress Style ========== */
+
+.dress-style .container {
+  padding: 4rem 1.6rem;
+  background-color: #f2f0f1;
+  border-radius: 2rem;
+  margin: 0 auto;
+}
+
+.dress-style h2 {
+  font-family: "Integral CF", sans-serif;
+  font-size: 3.2rem;
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+
+.dress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.dress-card {
+  position: relative;
+  display: block;
+  height: 19rem;
+  background-color: #fff;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+.dress-card h3 {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  font-size: 2.4rem;
+  z-index: 1;
+}
+
+.dress-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========== Happy Customers ========== */
+
+.testimonials {
+  padding: 5rem 1.6rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.4rem;
+}
+
+.section-header h2 {
+  font-family: "Integral CF", sans-serif;
+  font-size: 3.2rem;
+  line-height: 1;
+}
+
+.section-actions {
+  display: flex;
+  gap: 1.6rem;
+}
+
+.section-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.testimonial-list {
+  display: flex;
+  gap: 1.6rem;
+  overflow-x: auto;
+}
+
+.testimonial-card {
+  min-width: 32rem;
+  padding: 2.4rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 2rem;
+}
+
+.testimonial-rating {
+  margin-bottom: 1.6rem;
+}
+
+.testimonial-card h3 {
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+.testimonial-card p {
+  font-size: 1.4rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ========== Footer ========== */
+
+.footer {
+  padding: 5rem 1.6rem 2rem;
+  background-color: #f2f0f1;
+}
+
+.footer-top {
+  margin-bottom: 4rem;
+}
+
+.footer-top .logo {
+  display: inline-block;
+  margin-bottom: 1.6rem;
+}
+
+.footer-top > div > p {
+  margin-bottom: 2rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+}
+
+.footer-links h3 {
+  margin-bottom: 1.6rem;
+  font-size: 1.4rem;
+}
+
+.footer-links a {
+  display: block;
+  margin-bottom: 1.2rem;
+  color: #666;
+}
+
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin-bottom: 2rem;
+  color: #666;
+}
+
+.payment-methods {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}

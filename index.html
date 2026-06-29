@@ -3,129 +3,309 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <title>SHOP.CO</title>
   </head>
   <body>
-    <!-- promotion-banner -->
-    <div class="promotion-banner">
-      <p>
-        Sign up and get 20% off to your first order.
-        <span><a href="">Sign Up Now</a></span>
-      </p>
+    <!-- ========== Announcement Bar ========== -->
+    <div class="announcement-bar">
+      <div class="container">
+        <p>
+          Sign up and get 20% off your first order.
+          <a href="#">Sign Up Now</a>
+        </p>
+      </div>
     </div>
 
-    <!-- HEADER -->
+    <!-- ========== Header ========== -->
+
     <header class="header">
-      <div class="header__menu"></div>
-      <div class="header__logo"></div>
-      <div class="header__actions">
-        <div class="header__search"></div>
-        <div class="header__cart"></div>
-        <div class="header__user-profile"></div>
+      <div class="container">
+        <button class="menu-button" aria-label="Open menu">
+          <img src="./images/menu.svg" alt="" />
+        </button>
+
+        <a href="index.html" class="logo"> SHOP.CO </a>
+
+        <div class="header-actions">
+          <button aria-label="Search">
+            <img src="./images/search.svg" alt="" />
+          </button>
+
+          <button aria-label="Shopping cart">
+            <img src="./images/cart.svg" alt="" />
+          </button>
+
+          <button aria-label="Profile">
+            <img src="./images/profile.svg" alt="" />
+          </button>
+        </div>
       </div>
     </header>
 
-    <!-- HERO -->
-    <div class="hero">
-      <h1 class="display-large">Find cloths that matches your style</h1>
-      <p>
-        Browse through our diverse range of meticulously crafted garments,
-        designed to bring out your individuality and cater to your sense of
-        style.
-      </p>
-      <button>Shop Now</button>
-      <div class="hero__numbers">
-        <div class="hero__numbers-card">
-          <h3>200+</h3>
-          <p>International Brands</p>
-        </div>
-        <div class="hero__numbers-card">
-          <h3>2,000+</h3>
-          <p>High-Quality Products</p>
-        </div>
-        <div class="hero__numbers-card">
-          <h3>30,000+</h3>
-          <p>Happy Customers</p>
-        </div>
-      </div>
-      <div class="hero__img"></div>
-    </div>
+    <!-- ========== Hero ========== -->
 
-    <!-- BRANDS -->
-    <div class="brands"></div>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="display-large">FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
 
-    <!-- NEW ARRIVALS -->
-    <section class="new-arrivals">
-      <div class="section-title">
-        <div class="products-carousal">
-          <div class="product-card">
-            <div class="product-thumbnail"></div>
-            <div class="product-title"></div>
-            <div class="product-ratings"></div>
-            <div class="product-price"></div>
+          <p>
+            Browse through our diverse range of meticulously crafted garments,
+            designed to bring out your individuality and cater to your sense of
+            style.
+          </p>
+
+          <button>Shop Now</button>
+
+          <div class="hero-numbers">
+            <div>
+              <h3>200+</h3>
+              <p>International Brands</p>
+            </div>
+
+            <div>
+              <h3>2,000+</h3>
+              <p>High-Quality Products</p>
+            </div>
+
+            <div>
+              <h3>30,000+</h3>
+              <p>Happy Customers</p>
+            </div>
           </div>
         </div>
+
+        <div class="hero-image">
+          <img src="./images/hero-img.png" alt="" />
+        </div>
       </div>
-      <button>View All</button>
     </section>
 
-    <!-- BROWSE BY -->
-    <div class="browse-by"></div>
+    <!-- BRANDS -->
+    <!-- <div class="brands"></div> -->
 
-    <!-- TESTIMONIALS -->
-    <div class="testimonials"></div>
+    <!-- ========== New Arrivals ========== -->
 
-    <!-- SUBSCRIPTION -->
-    <div class="subscription">
-      <div class="subscription__heading">
-        Stay Upto date About Our Latest Offers
+    <section class="new-arrivals">
+      <div class="container">
+        <h2>NEW ARRIVALS</h2>
+
+        <div class="products">
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-1.png" alt="" />
+            </div>
+            <h3>T-shirt with Tape Details</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-2.png" alt="" />
+            </div>
+            <h3>Skinny Fit Jeans</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-3.png" alt="" />
+            </div>
+            <h3>Checkered Shirt</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-4.png" alt="" />
+            </div>
+            <h3>Sleeve Striped T-shirt</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+        </div>
+
+        <a href="#">View All</a>
       </div>
-      <form action="">
-        <input type="email" />
-        <input type="submit" />
-      </form>
-    </div>
+    </section>
 
-    <!-- FOOTER -->
-    <footer>
-      <div class="footer__top">
-        <div class="footer__logo">
-          <img src="" alt="" />
+    <!-- ========== Top selling ========== -->
+
+    <section class="top-selling">
+      <div class="container">
+        <h2>TOP SELLING</h2>
+
+        <div class="products">
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-1.png" alt="" />
+            </div>
+            <h3>T-shirt with Tape Details</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-2.png" alt="" />
+            </div>
+            <h3>Skinny Fit Jeans</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-3.png" alt="" />
+            </div>
+            <h3>Checkered Shirt</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img src="./images/product-img-4.png" alt="" />
+            </div>
+            <h3>Sleeve Striped T-shirt</h3>
+            <div class="product-rating"></div>
+            <div class="product-price">$120</div>
+          </article>
         </div>
-        <div class="footer_discrption">
-          We have clothes that suits your style and which you’re proud to wear.
-          From women to men.
-        </div>
-        <div class="footer__social">
-          <ul>
-            <li>
-              <a href=""><img src="#" alt="x-logo" /></a>
-            </li>
-            <li>
-              <a href=""><img src="#" alt="facebook-logo" /></a>
-            </li>
-            <li>
-              <a href=""><img src="#" alt="instagram-logo" /></a>
-            </li>
-            <li>
-              <a href=""><img src="#" alt="github-logo" /></a>
-            </li>
-          </ul>
+
+        <a href="#">View All</a>
+      </div>
+    </section>
+
+    <!-- ========== Browse by Dress Style ========== -->
+
+    <section class="dress-style">
+      <div class="container">
+        <h2>BROWSE BY DRESS STYLE</h2>
+
+        <div class="dress-list">
+          <a href="#" class="dress-card">
+            <h3>Casual</h3>
+            <img src="images/casual.png" alt="Casual" />
+          </a>
+
+          <a href="#" class="dress-card">
+            <h3>Formal</h3>
+            <img src="images/formal.png" alt="Formal" />
+          </a>
+
+          <a href="#" class="dress-card">
+            <h3>Party</h3>
+            <img src="images/party.png" alt="Party" />
+          </a>
+
+          <a href="#" class="dress-card">
+            <h3>Gym</h3>
+            <img src="images/gym.png" alt="Gym" />
+          </a>
         </div>
       </div>
-      <div class="footer__quick-links"></div>
-      <hr />
-      <div class="footer__bottom">
-        <p>Shop.co Shop.co © 2000-2023, All Rights Reserved</p>
-        <div class="payment">
-          <ul>
-            <li>
-              <a href=""><img src="#" alt="visa" /></a>
-            </li>
-            <li>
-              <a href=""><img src="#" alt="paypal" /></a>
-            </li>
-          </ul>
+    </section>
+
+    <!-- ========== Happy Customers ========== -->
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>OUR HAPPY CUSTOMERS</h2>
+
+          <div class="section-actions">
+            <button aria-label="Previous">
+              <!-- Left Arrow -->
+            </button>
+
+            <button aria-label="Next">
+              <!-- Right Arrow -->
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-list">
+          <article class="testimonial-card">
+            <div class="testimonial-rating"></div>
+
+            <h3>Sarah M.</h3>
+
+            <p>
+              "I'm blown away by the quality and style of the clothes I received
+              from Shop.co..."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a href="index.html" class="logo">SHOP.CO</a>
+
+            <p>
+              We have clothes that suits your style and which you're proud to
+              wear. From women to men.
+            </p>
+
+            <div class="social-links">
+              <a href="#"></a>
+              <a href="#"></a>
+              <a href="#"></a>
+              <a href="#"></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div>
+              <h3>COMPANY</h3>
+              <a href="#">About</a>
+              <a href="#">Features</a>
+              <a href="#">Works</a>
+              <a href="#">Career</a>
+            </div>
+
+            <div>
+              <h3>HELP</h3>
+              <a href="#">Customer Support</a>
+              <a href="#">Delivery Details</a>
+              <a href="#">Terms & Conditions</a>
+              <a href="#">Privacy Policy</a>
+            </div>
+
+            <div>
+              <h3>FAQ</h3>
+              <a href="#">Account</a>
+              <a href="#">Manage Deliveries</a>
+              <a href="#">Orders</a>
+              <a href="#">Payment</a>
+            </div>
+
+            <div>
+              <h3>RESOURCES</h3>
+              <a href="#">Free eBook</a>
+              <a href="#">Development Tutorial</a>
+              <a href="#">How to - Blog</a>
+              <a href="#">Youtube Playlist</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Shop.co © 2000-2023, All Rights Reserved</p>
+
+          <div class="payment-methods">
+            <!-- Payment Icons -->
+          </div>
         </div>
       </div>
     </footer>
